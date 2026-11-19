@@ -1,4 +1,4 @@
-#  Small C compiler for LLVM IR
+#  Simple C compiler for LLVM IR
 
 ## Feature of my Compiler
 ### Step 1. use lexical analyzer to recognize C subset then turn string to token  
